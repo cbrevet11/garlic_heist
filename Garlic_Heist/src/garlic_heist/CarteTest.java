@@ -12,7 +12,7 @@ import javax.swing.JFrame;
 import javax.swing.JPanel;
 import javax.swing.Timer;
 
-public class Garlic_Heist extends JFrame implements ActionListener {
+public class CarteTest extends JFrame implements ActionListener {
 
     // Taille "logique" du jeu = taille de la carte (29 colonnes x 17 lignes de tuiles).
     // Le jeu dessine toujours dans cette zone, ensuite elle est agrandie ou
@@ -52,7 +52,7 @@ public class Garlic_Heist extends JFrame implements ActionListener {
         }
     }
 
-    public Garlic_Heist() {
+    public CarteTest() {
         // initialisation de la fenetre
         this.setTitle("TileMupping");
         this.setResizable(true);
@@ -99,7 +99,7 @@ public class Garlic_Heist extends JFrame implements ActionListener {
     public static void main(String[] args) {
 
         // affichage fenêtre de jeu
-        Garlic_Heist fenetre = new Garlic_Heist();
+        CarteTest fenetre = new CarteTest();
         fenetre.setVisible(true);
 
         souris s = new souris();

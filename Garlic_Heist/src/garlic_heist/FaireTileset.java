@@ -15,8 +15,7 @@ public class FaireTileset {
         );
 
         // Tri du plus ancient au plus récent
-        Arrays.sort(fichiers, (f1, f2) ->
-        Long.compare(f1.lastModified(), f2.lastModified()));
+        Arrays.sort(fichiers);
 
         int lignes = (fichiers.length + colonnes - 1) / colonnes;
 

@@ -109,31 +109,31 @@ public class Carte {
         definir('B', 0, 0, true);   // Boite
         definir('o', 1, 0, true);   // cle
         definir('c', 2, 0, true);   // coffre
-        definir('s', 3, 0, true);   // scquelette
-        definir('~', 5, 0, true);   // eau
-        definir('|', 6, 0, true);    // mur vertical
-        definir('[', 7, 0, true);   // mur exté haut
-        definir(']', 0, 1, true);   // mur exté bas
-        definir('>', 1, 1, true);   // mur exté droit
-        definir('<', 2, 1, true);   // mur exté gauche
-        definir('f', 3, 1, true);   // or
-        definir('g', 4, 1, false);   // grille
-        definir('p', 5, 1, false);   // pics
-        definir('.', 7, 1, false);   // sol château
-        definir('b', 0, 2, false);   // sol beige
-        definir('r', 1, 2, false);   // sol rouge
-        definir('v', 2, 2, false);   // sol exté
-        definir('t', 7, 2, true);   // tonneau
-        definir('a', 0, 3, true);   // table, assiettes
-        definir('T', 1, 3, true);   // the
-        definir('h', 2, 3, true);   // poile cuisine
-        definir('j', 3, 3, true);   // plan de travail
-        definir('k', 4, 3, true);   // cheminée
-        definir('l', 5, 3, true);   // lavabo
-        definir('m', 6, 3, true);   // lit
-        definir('-', 7, 3, true);    // mur horizontal
-        definir('w', 0, 4, true);   // plaques cuisson
-        definir('x', 1, 4, false);   // sol cuisine
+        definir('s', 3, 0, true);   // crâne
+        definir('~', 4, 0, true);   // eau
+        definir('|', 5, 0, true);    // mur vertical
+        definir('[', 6, 0, true);   // mur exté haut
+        definir(']', 7, 0, true);   // mur exté bas
+        definir('>', 0, 1, true);   // mur exté droit
+        definir('<', 1, 1, true);   // mur exté gauche
+        definir('-', 2, 1, true);    // mur horizontal
+        definir('g', 3, 1, false);   // grille
+        definir('p', 4, 1, false);   // pics
+        definir('.', 5, 1, false);   // sol château
+        definir('b', 6, 1, false);   // sol beige
+        definir('r', 7, 1, false);   // sol rouge
+        definir('v', 0, 2, false);   // sol exté
+        definir('t', 1, 2, true);   // tonneau
+        definir('a', 2, 2, true);   // table, assiettes
+        definir('T', 3, 2, true);   // the
+        definir('h', 4, 2, true);   // poile cuisine
+        definir('j', 5, 2, true);   // plan de travail
+        definir('k', 6, 2, true);   // cheminée
+        definir('l', 7, 2, true);   // lavabo
+        definir('m', 0, 3, true);   // lit
+        definir('f', 1, 3, true);   // or
+        definir('w', 2, 3, true);   // plaques cuisson
+        definir('x', 3, 3, false);   // sol cuisine
     }
 
     // Découpe une tuile du tileset et l'associe à une lettre
